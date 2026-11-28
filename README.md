@@ -57,4 +57,4 @@ The original scripts identify Regan Yates's individual coursework and starter co
 - No modern ranking benchmark, semantic search, scale testing, or deployed service is claimed.
 - A portable build, small fixture corpus, configurable paths, and repeatable query checks would be useful modernization work.
 
-Documentation and source review: October 22, 2026. The six C++ implementation files passed a `g++ -fsyntax-only` check. Flex generation and full index/query execution were not tested in this environment.
+November 27, 2026: the six C++ implementation files passed a `g++ -fsyntax-only` check. Flex generation and full index/query execution were not tested in this environment.
